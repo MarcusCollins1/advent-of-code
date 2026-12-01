@@ -41,7 +41,7 @@ def getStars(year: int) -> int:
     return count
 
 def main():
-    years = range(2015, 2026)
+    years = range(2015, 2027)
 
     progress = {
         str(year): getStars(year)
