@@ -1,7 +1,7 @@
 import webbrowser
 from os import getcwd, path
 import requests
-SESSION_COOKIE = "53616c7465645f5f35878458bf60c7a18538781789c7224950a4dc0fe9571358534700a6e2893d817a75c2bc1525bd50cef795934500df11af009420571e94f4"
+SESSION_COOKIE = "53616c7465645f5f56b25e26ac94161e0ffa9c5dbd9af0e5ecc38c506bba00e999d2af24e95aab96a564f06b5172fcccf2d3798ec4e7a04501c2b6ead8e993a0"
 FOLDER_PATH = (getcwd()+"\\").replace("\\", "/")
 YEAR = int(FOLDER_PATH.split("/")[-2].replace("AOC ", ""))
 day = int(input("What day? "))
