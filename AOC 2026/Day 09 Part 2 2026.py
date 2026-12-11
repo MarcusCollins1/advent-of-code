@@ -18,15 +18,15 @@ class Trace:
         self.connections = (self.UP, self.DOWN) if letter == "|" else (self.LEFT, self.RIGHT) if letter == "-" else (self.DOWN, self.RIGHT) if letter == "F" else (self.DOWN, self.LEFT) if letter == "7" else (self.UP, self.RIGHT) if letter == "L" else (self.UP, self.LEFT)
 
     @classmethod
-    def fromConnections(t, con1: tuple[int, int], con2: tuple[int, int]):
+    def fromConnections(cls, con1: tuple[int, int], con2: tuple[int, int]):
         cons = (con1, con2)
         UP, DOWN, RIGHT, LEFT = (0, -1), (0, 1), (1, 0), (-1, 0)
-        if UP in cons and DOWN in cons: return t("|")
-        elif LEFT in cons and RIGHT in cons: return t("-")
-        elif DOWN in cons and RIGHT in cons: return t("F")
-        elif DOWN in cons and LEFT in cons: return t("7")
-        elif UP in cons and RIGHT in cons: return t("L")
-        elif UP in cons and LEFT in cons: return t("J")
+        if UP in cons and DOWN in cons: return cls("|")
+        elif LEFT in cons and RIGHT in cons: return cls("-")
+        elif DOWN in cons and RIGHT in cons: return cls("F")
+        elif DOWN in cons and LEFT in cons: return cls("7")
+        elif UP in cons and RIGHT in cons: return cls("L")
+        elif UP in cons and LEFT in cons: return cls("J")
         raise ValueError(f"Invalid, {con1}, {con2}")
 
 class Block:
